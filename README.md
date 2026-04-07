@@ -40,6 +40,8 @@ SQLite via SQLAlchemy
 ---
 
 ## Project Structure
+
+```
 p4-sql-agent/
 ├── app/
 │   ├── main.py                 # Streamlit entry point
@@ -67,6 +69,8 @@ p4-sql-agent/
 ├── pyproject.toml
 └── requirements.txt
 
+...
+```
 ---
 
 ## Setup
