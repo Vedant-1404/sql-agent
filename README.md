@@ -108,7 +108,7 @@ Which active projects are over budget vs their department budget?
 
 ---
 
-## How the ReAct loop works
+## How the React loop works
 
 1. **Thought** — agent reads your question and decides which tool to call first
 2. **Action: list_tables** — discovers what tables exist in the database
