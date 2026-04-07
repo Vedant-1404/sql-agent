@@ -69,7 +69,6 @@ p4-sql-agent/
 ├── pyproject.toml
 └── requirements.txt
 
-...
 ```
 ---
 
